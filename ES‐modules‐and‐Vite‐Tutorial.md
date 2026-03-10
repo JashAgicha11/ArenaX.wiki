@@ -1,5 +1,6 @@
-ES Modules and Their Connection with the Vite Framework
-Introduction
+**ES Modules and Their Connection with the Vite Framework**
+
+**Introduction**
 
 Modern JavaScript applications require better organization and scalability. As projects grow larger, writing all code in a single file becomes difficult to maintain. To solve this problem, JavaScript introduced ES Modules (ECMAScript Modules), which allow developers to split code into separate files and reuse functionality across the application.
 
@@ -181,3 +182,8 @@ ES Modules provide a modern and standardized way to structure JavaScript applica
 Vite takes advantage of ES Modules to create a fast development environment. During development, Vite uses the browser’s native module system, which eliminates the need for heavy bundling. During production, it bundles and optimizes the code using Rollup.
 
 Because of this architecture, Vite achieves significantly faster startup times and improved developer experience.
+
+References:
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules
+https://vitejs.dev/guide/
+https://javascript.info/modules-intro
