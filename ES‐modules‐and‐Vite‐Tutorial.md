@@ -174,5 +174,10 @@ Hot Module Replacement | Instant updates during development
 Tree Shaking | Removes unused code
 Efficient dependency loading | Only required files are loaded
 
-</body></html>
-<img width="1440" height="900" alt="Screenshot 2026-03-10 at 11 59 05 PM" src="https://github.com/user-attachments/assets/0a05ea56-e3c9-4dda-a92a-db12ef0cfb34" />
+10. Conclusion
+
+ES Modules provide a modern and standardized way to structure JavaScript applications by allowing code to be split into reusable modules.
+
+Vite takes advantage of ES Modules to create a fast development environment. During development, Vite uses the browser’s native module system, which eliminates the need for heavy bundling. During production, it bundles and optimizes the code using Rollup.
+
+Because of this architecture, Vite achieves significantly faster startup times and improved developer experience.
