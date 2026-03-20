@@ -37,3 +37,49 @@ Before ES Modules, JavaScript used global scripts.
 ```html
 <script src="file1.js"></script>
 <script src="file2.js"></script>
+```
+
+### Problems:
+- Global variable conflicts  
+- Script loading order issues  
+- Difficult to maintain large apps  
+- Hard to reuse code  
+
+---
+
+## 3. Exporting in ES Modules
+
+### Named exports:
+```javascript
+// math.js
+export function add(a, b) {
+  return a + b;
+}
+
+export function subtract(a, b) {
+  return a - b;
+}
+```
+
+### Default export:
+```javascript
+export default function multiply(a, b) {
+  return a * b;
+}
+```
+
+## 4. Importing in ES Modules
+
+To use functions from another module, we import them.
+
+### Named import:
+```javascript
+import { add, subtract } from "./math.js";
+
+console.log(add(2, 3));
+```
+
+### Default import:
+```javascript
+import multiply from "./math.js";
+```
